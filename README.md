@@ -1,2 +1,1 @@
-# bbseed-sub3
-security research fixture
+BBLFSCTL-bbseed-sub3

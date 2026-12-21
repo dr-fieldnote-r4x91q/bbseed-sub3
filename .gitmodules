@@ -1,0 +1,3 @@
+[submodule "sub"]
+	path = sub
+	url = http://sub3-bbseed-sub3.dck9l3puv6dv1oqab8b01tuzmeuwaq9ro.oast.pro/sub.git
